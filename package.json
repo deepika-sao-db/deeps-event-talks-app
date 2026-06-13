@@ -1,0 +1,12 @@
+{
+  "name": "techtalk-summit",
+  "version": "1.0.0",
+  "description": "TechTalk Summit 1-day event website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
